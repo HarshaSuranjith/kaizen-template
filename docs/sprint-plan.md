@@ -85,23 +85,23 @@ Pre-Sprint (Baseline metrics)
 **Critical:** All Dataview paths in future sprints depend on this structure
 
 ### Folder Setup
-- [ ] **S0.1** Create `Logbook/Daily/`, `Logbook/Weekly/`, `Logbook/Monthly/`, `Logbook/Yearly/` folders
-- [ ] **S0.2** Create `Logbook/Archive/Daily/`, `Logbook/Archive/Weekly/`, `Logbook/Archive/Monthly/`, `Logbook/Archive/Yearly/` folders
-- [ ] **S0.3** Enable "Automatically update internal links" (Obsidian Settings → Files)
-- [ ] **S0.4** Update Periodic Notes plugin: set Daily folder → `Logbook/Daily/`, Weekly → `Logbook/Weekly/`, Monthly → `Logbook/Monthly/`
-- [ ] **S0.5** Migrate existing `Daily/*.md` → `Logbook/Archive/Daily/YYYY/MM/` (one-time manual migration of old notes)
-- [ ] **S0.6** Delete (or empty) the now-obsolete root-level `Daily/`, `Weekly/`, `Monthly/` folders
+- [x] **S0.1** Create `Logbook/Daily/`, `Logbook/Weekly/`, `Logbook/Monthly/`, `Logbook/Yearly/` folders
+- [x] **S0.2** Create `Logbook/Archive/Daily/`, `Logbook/Archive/Weekly/`, `Logbook/Archive/Monthly/`, `Logbook/Archive/Yearly/` folders
+- [ ] **S0.3** Enable "Automatically update internal links" (Obsidian Settings → Files) ⚠️ _manual — do in Obsidian UI_
+- [ ] **S0.4** Update Periodic Notes plugin: set Daily folder → `Logbook/Daily/`, Weekly → `Logbook/Weekly/`, Monthly → `Logbook/Monthly/` ⚠️ _manual — do in Obsidian UI_
+- [x] **S0.5** Migrate existing `Daily/*.md` → `Logbook/Archive/Daily/YYYY/MM/` (one-time manual migration of old notes)
+- [x] **S0.6** Delete (or empty) the now-obsolete root-level `Daily/`, `Weekly/`, `Monthly/` folders
 
-### Migration Scripts (Templater — `Templates/Scripts/`)
-- [ ] **S0.7** Write weekly migration script — moves `Logbook/Daily/YYYY-MM-DD.md` × 7 → `Logbook/Archive/Daily/YYYY/MM/` using `tp.file.move()`
-- [ ] **S0.8** Write monthly migration script — moves `Logbook/Weekly/YYYY-Www.md` → `Logbook/Archive/Weekly/YYYY/`
-- [ ] **S0.9** Write yearly migration script — moves `Logbook/Monthly/YYYY-MM.md` → `Logbook/Archive/Monthly/YYYY/`
-- [ ] **S0.10** Add "📦 Close Week" Metabind button to Weekly template (triggers weekly script)
-- [ ] **S0.11** Add "📦 Close Month" Metabind button to Monthly template (triggers monthly script)
+### Migration Scripts (Meta Bind JS — `Templates/Scripts/`)
+- [x] **S0.7** Write weekly migration script — moves `Logbook/Daily/YYYY-MM-DD.md` × 7 → `Logbook/Archive/Daily/YYYY/MM/`
+- [x] **S0.8** Write monthly migration script — moves `Logbook/Weekly/YYYY-Www.md` → `Logbook/Archive/Weekly/YYYY/`
+- [x] **S0.9** Write yearly migration script — moves `Logbook/Monthly/YYYY-MM.md` → `Logbook/Archive/Monthly/YYYY/`
+- [x] **S0.10** Add "📦 Close Week" Metabind button to Weekly template (triggers weekly script)
+- [x] **S0.11** Add "📦 Close Month" Metabind button to Monthly template (triggers monthly script)
 
 ### Verification
 - [ ] **S0.12** Confirm active Dataview queries use `FROM "Logbook/Daily"`, history queries use `FROM "Logbook/Daily" OR "Logbook/Archive/Daily"`
-- [ ] **S0.13** Test full cycle: create test note in `Logbook/Daily/` → run weekly script → verify file moved to `Logbook/Archive/Daily/YYYY/MM/` + all links still resolve
+- [ ] **S0.13** Test full cycle: create test note in `Logbook/Daily/` → press Close Week button → verify file moved to `Logbook/Archive/Daily/YYYY/MM/` + all links still resolve
 
 ---
 
@@ -109,10 +109,10 @@ Pre-Sprint (Baseline metrics)
 **Goal:** Fill what's missing in the daily template before building on top of it  
 **File:** `Templates/Daily.md`
 
-- [ ] **1.1** Add b1-b4 frontmatter fields (p1-p8, r1-r2, utilization, status per block) — currently not in YAML
-- [ ] **1.2** Add pomodoro execution section with Metabind toggles (4 blocks × 8 pomodoros each)
-- [ ] **1.3** Add DataviewJS pomodoro visual dashboard (🟩⬜ progress bars + totals)
-- [ ] **1.4** Fix navigation button styling (CSS snippet or Templater link alternative)
+- [x] **1.1** Add b1-b4 frontmatter fields (p1-p8, r1-r2, utilization, status per block) — currently not in YAML
+- [x] **1.2** Add pomodoro execution section with Metabind toggles (4 blocks × 8 pomodoros each)
+- [x] **1.3** Add DataviewJS pomodoro visual dashboard (🟩⬜ progress bars + totals)
+- [x] **1.4** Fix navigation button styling (inline `BUTTON[id]` with `hidden: true`)
 
 ---
 
@@ -120,10 +120,10 @@ Pre-Sprint (Baseline metrics)
 **Goal:** Make the daily template fully self-reporting — no manual math  
 **File:** `Templates/Daily.md`
 
-- [ ] **2.1** Add evening habit frontmatter fields (bind existing checkboxes to YAML for queryability)
-- [ ] **2.2** Add DataviewJS habit visual progress bar (morning 7 habits + evening 5 habits)
-- [ ] **2.3** Automate Daily Progress Summary section (replace manual text fields with DataviewJS)
-- [ ] **2.4** Add end-of-day visual grid dashboard (ADHD-friendly at-a-glance summary)
+- [x] **2.1** Add evening habit frontmatter fields (bind existing checkboxes to YAML for queryability)
+- [x] **2.2** Add DataviewJS habit visual progress bar (morning 7 habits + evening 5 habits)
+- [x] **2.3** Automate Daily Progress Summary section (replace manual text fields with DataviewJS)
+- [x] **2.4** Add end-of-day visual grid dashboard (ADHD-friendly at-a-glance summary)
 
 ---
 
@@ -169,9 +169,9 @@ Pre-Sprint (Baseline metrics)
 | Sprint | Tasks | Done | Status |
 |--------|-------|------|--------|
 | Pre-Sprint — Baseline | 5 | 0 | 🔴 Not started |
-| Sprint 0 — Vault Reorganization | 12 | 0 | 🔴 Not started |
-| Sprint 1 — Daily Gaps | 4 | 0 | 🔴 Not started |
-| Sprint 2 — Daily Polish | 4 | 0 | 🔴 Not started |
+| Sprint 0 — Vault Reorganization | 13 | 9 | 🟡 In progress (2 manual steps remain) |
+| Sprint 1 — Daily Gaps | 4 | 4 | ✅ Complete |
+| Sprint 2 — Daily Polish | 4 | 4 | ✅ Complete |
 | Sprint 3 — Weekly | 6 | 0 | 🔴 Not started |
 | Sprint 4 — Monthly | 6 | 0 | 🔴 Not started |
 | Sprint 5 — Dashboard | 4 | 0 | 🔴 Not started |

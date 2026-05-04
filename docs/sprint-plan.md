@@ -1,18 +1,107 @@
 # 🗂️ Sprint Plan — Obsidian Kaizen System
 
-> Last updated: 2026-05-04
+> Last updated: 2026-05-04  
+> Sources: `claude.md` (template structure) + `improvements.md` (ADHD optimizations)
+
+---
+
+## Vault Structure (Target)
+
+```
+Kaizen/
+├── Logbook/                          ← single source of truth for all notes
+│   ├── Daily/                        ← active daily notes (current week, flat)
+│   │   └── 2026-05-04.md
+│   ├── Weekly/                       ← active weekly notes (current month, flat)
+│   │   └── 2026-W19.md
+│   ├── Monthly/                      ← active monthly notes (current year, flat)
+│   │   └── 2026-05.md
+│   ├── Yearly/
+│   │   └── 2026.md
+│   └── Archive/                      ← all archived notes live here
+│       ├── Daily/YYYY/MM/
+│       │   └── 2026/04/2026-04-28.md
+│       ├── Weekly/YYYY/
+│       │   └── 2026/2026-W18.md
+│       ├── Monthly/YYYY/
+│       │   └── 2026/2026-04.md
+│       └── Yearly/
+│           └── 2025.md
+│
+├── Templates/                        ← permanent, never archived
+│   ├── Daily.md
+│   ├── Weekly.md
+│   ├── Monthly.md
+│   └── Dashboard.md
+│
+├── Dashboards/
+└── docs/
+```
+
+**How notes are created:**  
+Periodic Notes plugin points directly to `Logbook/Daily/`, `Logbook/Weekly/`, `Logbook/Monthly/` — notes start flat (active).
+
+**Migration triggers:**
+- Weekly close → moves `Logbook/Daily/YYYY-MM-DD.md` × 7 → `Logbook/Archive/Daily/YYYY/MM/`
+- Monthly close → moves `Logbook/Weekly/YYYY-Www.md` × ~4 → `Logbook/Archive/Weekly/YYYY/`
+- Yearly close → moves `Logbook/Monthly/YYYY-MM.md` × 12 → `Logbook/Archive/Monthly/YYYY/`
+
+**Dataview queries:**
+- Active only: `FROM "Logbook/Daily"`
+- Full history: `FROM "Logbook/Daily" OR "Logbook/Archive/Daily"`
 
 ---
 
 ## Dependency Chain
 
 ```
-Sprint 1 (Daily gaps)
-    └─► Sprint 2 (Daily polish)
-            └─► Sprint 3 (Weekly — needs daily YAML fields from S1+S2)
-                    └─► Sprint 4 (Monthly — needs weekly template from S3)
-                            └─► Sprint 5 (Dashboard — needs all data sources)
+Pre-Sprint (Baseline metrics)
+    └─► Sprint 0 (Vault reorganization — Logbook structure + migration scripts)
+            └─► Sprint 1 (Daily gaps — pomodoro + buttons)
+                    └─► Sprint 2 (Daily polish — habits + summary)
+                            ├─► Sprint 3 (Weekly — needs daily YAML from S1+S2)
+                            │       └─► Sprint 4 (Monthly — needs weekly from S3)
+                            │               └─► Sprint 5 (Dashboard — needs all sources)
+                            └─► Sprint 6 (ADHD: Gamification + Energy)
+                                    └─► Sprint 7 (ADHD: Focus + Accountability)
 ```
+
+---
+
+## 🔬 Pre-Sprint — Baseline Measurement
+**Goal:** Capture current performance before any changes (required for success metrics)  
+**File:** Manual tracking in any daily note
+
+- [ ] **0.1** Record average daily pomodoros completed (track 3–5 days): __ / 32
+- [ ] **0.2** Record habit completion rate: __%
+- [ ] **0.3** Record task completion rate: __%
+- [ ] **0.4** Record context switches per block (estimate): __
+- [ ] **0.5** Record time estimation accuracy (estimate vs actual): __%
+
+---
+
+## 🏃 Sprint 0 — Vault Reorganization
+**Goal:** Establish Logbook as the single note store and build migration scripts  
+**Critical:** All Dataview paths in future sprints depend on this structure
+
+### Folder Setup
+- [ ] **S0.1** Create `Logbook/Daily/`, `Logbook/Weekly/`, `Logbook/Monthly/`, `Logbook/Yearly/` folders
+- [ ] **S0.2** Create `Logbook/Archive/Daily/`, `Logbook/Archive/Weekly/`, `Logbook/Archive/Monthly/`, `Logbook/Archive/Yearly/` folders
+- [ ] **S0.3** Enable "Automatically update internal links" (Obsidian Settings → Files)
+- [ ] **S0.4** Update Periodic Notes plugin: set Daily folder → `Logbook/Daily/`, Weekly → `Logbook/Weekly/`, Monthly → `Logbook/Monthly/`
+- [ ] **S0.5** Migrate existing `Daily/*.md` → `Logbook/Archive/Daily/YYYY/MM/` (one-time manual migration of old notes)
+- [ ] **S0.6** Delete (or empty) the now-obsolete root-level `Daily/`, `Weekly/`, `Monthly/` folders
+
+### Migration Scripts (Templater — `Templates/Scripts/`)
+- [ ] **S0.7** Write weekly migration script — moves `Logbook/Daily/YYYY-MM-DD.md` × 7 → `Logbook/Archive/Daily/YYYY/MM/` using `tp.file.move()`
+- [ ] **S0.8** Write monthly migration script — moves `Logbook/Weekly/YYYY-Www.md` → `Logbook/Archive/Weekly/YYYY/`
+- [ ] **S0.9** Write yearly migration script — moves `Logbook/Monthly/YYYY-MM.md` → `Logbook/Archive/Monthly/YYYY/`
+- [ ] **S0.10** Add "📦 Close Week" Metabind button to Weekly template (triggers weekly script)
+- [ ] **S0.11** Add "📦 Close Month" Metabind button to Monthly template (triggers monthly script)
+
+### Verification
+- [ ] **S0.12** Confirm active Dataview queries use `FROM "Logbook/Daily"`, history queries use `FROM "Logbook/Daily" OR "Logbook/Archive/Daily"`
+- [ ] **S0.13** Test full cycle: create test note in `Logbook/Daily/` → run weekly script → verify file moved to `Logbook/Archive/Daily/YYYY/MM/` + all links still resolve
 
 ---
 
@@ -79,9 +168,11 @@ Sprint 1 (Daily gaps)
 
 | Sprint | Tasks | Done | Status |
 |--------|-------|------|--------|
+| Pre-Sprint — Baseline | 5 | 0 | 🔴 Not started |
+| Sprint 0 — Vault Reorganization | 12 | 0 | 🔴 Not started |
 | Sprint 1 — Daily Gaps | 4 | 0 | 🔴 Not started |
 | Sprint 2 — Daily Polish | 4 | 0 | 🔴 Not started |
 | Sprint 3 — Weekly | 6 | 0 | 🔴 Not started |
 | Sprint 4 — Monthly | 6 | 0 | 🔴 Not started |
 | Sprint 5 — Dashboard | 4 | 0 | 🔴 Not started |
-| **Total** | **24** | **0** | |
+| **Total** | **41** | **0** | |

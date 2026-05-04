@@ -1,0 +1,48 @@
+{
+  "recentFiles": [
+    {
+      "basename": "2026-05-04",
+      "path": "Daily/2026-05-04.md"
+    },
+    {
+      "basename": "Daily",
+      "path": "Templates/Daily.md"
+    },
+    {
+      "basename": "daily-test",
+      "path": "Daily/daily-test.md"
+    },
+    {
+      "basename": "2025-12-27",
+      "path": "Daily/2025-12-27.md"
+    },
+    {
+      "basename": "2025-11-29",
+      "path": "Daily/2025-11-29.md"
+    },
+    {
+      "basename": "Weekly",
+      "path": "Templates/Weekly.md"
+    },
+    {
+      "basename": "Welcome",
+      "path": "Welcome.md"
+    },
+    {
+      "basename": "2025-12-01",
+      "path": "Daily/2025-12-01.md"
+    },
+    {
+      "basename": "2025-12-17",
+      "path": "Daily/2025-12-17.md"
+    },
+    {
+      "basename": "Dashboard",
+      "path": "Templates/Dashboard.md"
+    }
+  ],
+  "omittedPaths": [],
+  "omittedTags": [],
+  "updateOn": "file-open",
+  "omitBookmarks": false
+}

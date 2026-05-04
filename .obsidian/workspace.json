@@ -1,0 +1,265 @@
+{
+  "main": {
+    "id": "278637ac919248d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "0438016e71e6a68f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "94f5fce979da1e0a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Daily/2026-05-04.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "2026-05-04"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "95c9ba26b39a37aa",
+    "type": "split",
+    "children": [
+      {
+        "id": "4edd827276921948",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6494f1c37a6dccc8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "afb70d02afa1281c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7dc9884c9b43def5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "8021307e01f7b78b",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "clock",
+              "title": "Recent Files"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "365c69ac5c84408b",
+    "type": "split",
+    "children": [
+      {
+        "id": "84160ef7cf26b8d0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "290fdea02beef277",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "pinned": true,
+              "icon": "calendar-with-checkmark",
+              "title": "Timeline"
+            }
+          },
+          {
+            "id": "154041e99af836bd",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Daily/2025-11-29.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 2025-11-29"
+            }
+          },
+          {
+            "id": "7f4a6a703eae659e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "b48f1714f08844c1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f8ae302454a707fd",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "18bf2669655d4e31",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          },
+          {
+            "id": "1f06e1d18fd82532",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "checkmark",
+              "title": "Todo List"
+            }
+          },
+          {
+            "id": "4543fcd809faf8eb",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Daily/2025-11-29.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties for 2025-11-29"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-day-planner:Open Timeline": false,
+      "obsidian-day-planner:Open Multi-Day View": false,
+      "obsidian-focus-mode:Toggle Focus Mode (Shift + Click to show active pane only)": false,
+      "mermaid-tools:Open Mermaid Toolbar": false,
+      "periodic-notes:Open today": false
+    }
+  },
+  "active": "94f5fce979da1e0a",
+  "lastOpenFiles": [
+    "docs/sprint-plan.md",
+    "docs",
+    "claude.md",
+    "Templates/Daily.md",
+    "Daily/2026-05-04.md",
+    "Daily/daily-test.md",
+    "Daily/2025-12-27.md",
+    "Daily/2025-11-29.md",
+    "Templates/Weekly.md",
+    "Welcome.md",
+    "Daily/2025-12-01.md",
+    "Daily/2025-12-17.md",
+    "Templates/Scripts/add-task.js~",
+    "Templates/Scripts/add-task.js",
+    "Templates/Scripts/Untitled.md",
+    "Templates/Scripts",
+    "Templates/Dashboard.md",
+    "Untitled.md",
+    "2025-11-29.md",
+    "<% tp.date.now(\"YYYY-[W]WW\", 0, tp.file.title, \"YYYY-MM-DD\") %>.md",
+    "Templates/Monthly.md",
+    "Dashboards",
+    "Monthly",
+    "Weekly",
+    "Daily",
+    "Templates"
+  ]
+}
